@@ -4,7 +4,7 @@
 >
 > Discover notable projects across 10 categories without sifting through search results.
 >
-> 📅 **Last updated:** `2026-12-17`
+> 📅 **Last updated:** `2026-12-18`
 >
 > 🌟 If you find this radar useful, give it a **star**.
 
@@ -30,11 +30,11 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 324052 | 🔄 47394 | The agent harness performance optimization system. Skills, instincts, memory, ... |
-| **#2** | [obra/superpowers](https://github.com/obra/superpowers) | ⭐ 339336 | 🔄 30222 | An agentic skills framework & software development methodology that works. |
-| **#3** | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 273669 | 🔄 62454 | The agent that grows with you |
-| **#4** | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 214404 | 🔄 61881 | Fair-code workflow automation platform with native AI capabilities. Combine vi... |
-| **#5** | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188554 | 🔄 45778 | AutoGPT gives you a team of AI experts for research, content, sales, and opera... |
+| **#1** | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 324468 | 🔄 47440 | The agent harness performance optimization system. Skills, instincts, memory, ... |
+| **#2** | [obra/superpowers](https://github.com/obra/superpowers) | ⭐ 339998 | 🔄 30270 | An agentic skills framework & software development methodology that works. |
+| **#3** | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 274032 | 🔄 62574 | The agent that grows with you |
+| **#4** | [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 214516 | 🔄 61888 | Fair-code workflow automation platform with native AI capabilities. Combine vi... |
+| **#5** | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188593 | 🔄 45773 | AutoGPT gives you a team of AI experts for research, content, sales, and opera... |
 
 <a name="llm-inference-serving-engines"></a>
 
@@ -42,11 +42,11 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 190434 | 🔄 19658 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, ... |
-| **#2** | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ⭐ 151673 | 🔄 18252 | The most powerful and modular diffusion model GUI, api and backend with a grap... |
-| **#3** | [vllm-project/vllm](https://github.com/vllm-project/vllm) | ⭐ 98995 | 🔄 26352 | A high-throughput and memory-efficient inference and serving engine for LLMs |
-| **#4** | [BerriAI/litellm](https://github.com/BerriAI/litellm) | ⭐ 65184 | 🔄 14150 | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs ... |
-| **#5** | [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | ⭐ 57682 | 🔄 7635 | Complete API layer for private AI applications on local models: RAG, skills, t... |
+| **#1** | [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 190563 | 🔄 19684 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, ... |
+| **#2** | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | ⭐ 151830 | 🔄 18275 | The most powerful and modular diffusion model GUI, api and backend with a grap... |
+| **#3** | [vllm-project/vllm](https://github.com/vllm-project/vllm) | ⭐ 99067 | 🔄 26404 | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| **#4** | [BerriAI/litellm](https://github.com/BerriAI/litellm) | ⭐ 65264 | 🔄 14189 | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs ... |
+| **#5** | [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | ⭐ 57685 | 🔄 7634 | Complete API layer for private AI applications on local models: RAG, skills, t... |
 
 <a name="rag-vector-databases"></a>
 
@@ -54,11 +54,11 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ⭐ 161877 | 🔄 15634 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a query... |
-| **#2** | [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 116066 | 🔄 14738 | The Postgres development platform. Supabase gives you a dedicated Postgres dat... |
-| **#3** | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | ⭐ 123174 | 🔄 10813 | Persistent Context Across Sessions for Every Agent –  Captures everything your... |
-| **#4** | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | ⭐ 60972 | 🔄 7693 | The best-benchmarked open-source AI memory system. And it's free. |
-| **#5** | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | ⭐ 60234 | 🔄 2825 | A lightning-fast search engine API bringing AI-powered hybrid search to your s... |
+| **#1** | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ⭐ 162251 | 🔄 15672 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a query... |
+| **#2** | [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 116130 | 🔄 14752 | The Postgres development platform. Supabase gives you a dedicated Postgres dat... |
+| **#3** | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | ⭐ 123278 | 🔄 10824 | Persistent Context Across Sessions for Every Agent –  Captures everything your... |
+| **#4** | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | ⭐ 60991 | 🔄 7691 | The best-benchmarked open-source AI memory system. And it's free. |
+| **#5** | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | ⭐ 60244 | 🔄 2828 | A lightning-fast search engine API bringing AI-powered hybrid search to your s... |
 
 <a name="llm-fine-tuning-training"></a>
 
@@ -66,9 +66,9 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ⭐ 110084 | 🔄 17030 | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
-| **#2** | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | ⭐ 76597 | 🔄 9461 | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
-| **#3** | [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | ⭐ 67858 | 🔄 6763 | 🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side no... |
+| **#1** | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | ⭐ 110146 | 🔄 17041 | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
+| **#2** | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | ⭐ 76607 | 🔄 9465 | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
+| **#3** | [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | ⭐ 67862 | 🔄 6764 | 🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side no... |
 
 <a name="mcp-tool-use-ecosystem"></a>
 
@@ -76,11 +76,11 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [morluto/rea](https://github.com/morluto/rea) | ⭐ 502155 | 🔄 120287 | Reverse engineer anything, Reimagine everything. RE anything from app behavior... |
-| **#2** | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ⭐ 99287 | 🔄 22935 | A collection of MCP servers. |
-| **#3** | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | ⭐ 109703 | 🔄 11570 | 🕷️ The BEST Web Scraping framework that handles everything from a single reque... |
-| **#4** | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | ⭐ 64448 | 🔄 24992 | ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS... |
-| **#5** | [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 81936 | 🔄 6771 | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infras... |
+| **#1** | [morluto/rea](https://github.com/morluto/rea) | ⭐ 503278 | 🔄 120457 | Reverse engineer anything, Reimagine everything. RE anything from app behavior... |
+| **#2** | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ⭐ 99328 | 🔄 23055 | A collection of MCP servers. |
+| **#3** | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | ⭐ 109800 | 🔄 11589 | 🕷️ The BEST Web Scraping framework that handles everything from a single reque... |
+| **#4** | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | ⭐ 64479 | 🔄 24992 | ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS... |
+| **#5** | [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 81949 | 🔄 6772 | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infras... |
 
 <a name="vision-audio-multimodal-ai"></a>
 
@@ -88,11 +88,11 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 169931 | 🔄 35518 | 🤗 Transformers: the model-definition framework for state-of-the-art machine le... |
-| **#2** | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 165431 | 🔄 30374 | Stable Diffusion web UI |
-| **#3** | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | ⭐ 129186 | 🔄 14540 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo... |
-| **#4** | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | ⭐ 89121 | 🔄 12179 | Create and edit videos with AI agents. OpenMontage is an open-source video pro... |
-| **#5** | [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | ⭐ 85191 | 🔄 11671 | List of Computer Science courses with video lectures. |
+| **#1** | [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 169995 | 🔄 35528 | 🤗 Transformers: the model-definition framework for state-of-the-art machine le... |
+| **#2** | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 165435 | 🔄 30374 | Stable Diffusion web UI |
+| **#3** | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | ⭐ 129587 | 🔄 14591 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo... |
+| **#4** | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | ⭐ 89382 | 🔄 12234 | Create and edit videos with AI agents. OpenMontage is an open-source video pro... |
+| **#5** | [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | ⭐ 85201 | 🔄 11671 | List of Computer Science courses with video lectures. |
 
 <a name="ai-powered-coding-assistants"></a>
 
@@ -100,8 +100,8 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | ⭐ 145203 | 🔄 34561 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Ju... |
-| **#2** | [github/spec-kit](https://github.com/github/spec-kit) | ⭐ 155960 | 🔄 13992 | 💫 Toolkit to help you get started with SDD or any other process! |
+| **#1** | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | ⭐ 145217 | 🔄 34554 | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Ju... |
+| **#2** | [github/spec-kit](https://github.com/github/spec-kit) | ⭐ 156113 | 🔄 14003 | 💫 Toolkit to help you get started with SDD or any other process! |
 
 <a name="prompt-engineering-evaluation"></a>
 
@@ -109,11 +109,11 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | ⭐ 125552 | 🔄 67860 | 21 Lessons, Get Started Building with Generative AI |
-| **#2** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 214927 | 🔄 12588 | Makes your AI agent think like the laziest senior dev in the room. The best co... |
-| **#3** | [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 180177 | 🔄 22873 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the ... |
-| **#4** | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | ⭐ 127136 | 🔄 7446 | why use many token when few token do trick. Skill + local proxy for coding age... |
-| **#5** | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | ⭐ 74800 | 🔄 12201 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system p... |
+| **#1** | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | ⭐ 125603 | 🔄 67884 | 21 Lessons, Get Started Building with Generative AI |
+| **#2** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 215632 | 🔄 12649 | Makes your AI agent think like the laziest senior dev in the room. The best co... |
+| **#3** | [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 180261 | 🔄 22872 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the ... |
+| **#4** | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | ⭐ 127346 | 🔄 7464 | why use many token when few token do trick. Skill + local proxy for coding age... |
+| **#5** | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | ⭐ 74840 | 🔄 12204 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system p... |
 
 <a name="ai-safety-security-guardrails"></a>
 
@@ -129,11 +129,11 @@
 
 | Rank | Project | ⭐ Stars | 🔄 Forks | 💡 Description |
 | :---: | :--- | :---: | :---: | :--- |
-| **#1** | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 396338 | 🔄 83231 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
-| **#2** | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | ⭐ 200194 | 🔄 76814 | An Open Source Machine Learning Framework for Everyone |
-| **#3** | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ⭐ 161305 | 🔄 23383 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| **#4** | [pytorch/pytorch](https://github.com/pytorch/pytorch) | ⭐ 106060 | 🔄 30269 | Tensors and Dynamic neural networks in Python with strong GPU acceleration |
-| **#5** | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 130828 | 🔄 11094 | Composable, accessible components with thoughtful defaults. Build your own com... |
+| **#1** | [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 396382 | 🔄 83247 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
+| **#2** | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | ⭐ 200228 | 🔄 76816 | An Open Source Machine Learning Framework for Everyone |
+| **#3** | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ⭐ 161400 | 🔄 23392 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| **#4** | [pytorch/pytorch](https://github.com/pytorch/pytorch) | ⭐ 106124 | 🔄 30285 | Tensors and Dynamic neural networks in Python with strong GPU acceleration |
+| **#5** | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 130924 | 🔄 11109 | Composable, accessible components with thoughtful defaults. Build your own com... |
 
 ---
 
